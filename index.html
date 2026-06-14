@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Malaury Cousin — Développeuse web full-stack</title>
+    <meta
+      name="description"
+      content="Portfolio de Malaury Cousin, développeuse web full-stack."
+    />
+    <meta
+      property="og:title"
+      content="Malaury Cousin — Développeuse web full-stack"
+    />
+    <meta
+      property="og:description"
+      content="Portfolio : mes compétences et mes réalisations."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <a href="#accueil" class="nav__logo">Malaury Cousin</a>
+
+        <ul class="nav__menu" id="menu">
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#competences">Compétences</a></li>
+          <li><a href="#realisations">Réalisations</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button class="nav__burger" id="burger" aria-label="Ouvrir le menu">
+          <svg
+            width="26"
+            height="26"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+          >
+            <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="accueil" class="hero">
+        <div class="container hero__inner reveal">
+          <p class="overline">Portfolio</p>
+          <h1 class="hero__title">Malaury Cousin</h1>
+          <span class="hero__rule"></span>
+          <p class="hero__role">Développeuse web full-stack</p>
+          <p class="hero__lead">
+            Curieuse et passionnée, je conçois des applications web complètes,
+            de l'interface jusqu'à la base de données.
+          </p>
+          <div class="hero__actions">
+            <a href="#realisations" class="btn btn--solid"
+              >Voir mes réalisations</a
+            >
+            <a href="#contact" class="btn btn--ghost">Me contacter</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="competences" class="section">
+        <div class="container">
+          <div class="section__head reveal">
+            <p class="overline">Savoir-faire</p>
+            <h2 class="section__title">Compétences</h2>
+          </div>
+
+          <div class="grid grid--3">
+            <article class="glass card reveal">
+              <h3 class="card__title">Front-end</h3>
+              <ul class="tags">
+                <li>React</li>
+                <li>React Router</li>
+                <li>JavaScript</li>
+                <li>Tailwind CSS</li>
+                <li>Vite</li>
+                <li>HTML5</li>
+                <li>CSS3</li>
+              </ul>
+            </article>
+
+            <article class="glass card reveal">
+              <h3 class="card__title">Back-end</h3>
+              <ul class="tags">
+                <li>PHP</li>
+                <li>MySQL</li>
+                <li>Composer</li>
+              </ul>
+            </article>
+
+            <article class="glass card reveal">
+              <h3 class="card__title">Outils</h3>
+              <ul class="tags">
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>VS Code</li>
+                <li>Figma</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="realisations" class="section">
+        <div class="container">
+          <div class="section__head reveal">
+            <p class="overline">Sélection</p>
+            <h2 class="section__title">Réalisations</h2>
+          </div>
+
+          <div class="grid grid--2">
+            <article class="glass project reveal">
+              <img src="assets/Annuaire_page.png" alt="image du site" />
+              <div class="project__media">Annuaire&nbsp;Alumni</div>
+              <div class="project__body">
+                <h3 class="card__title">Annuaire Alumni GRETA</h3>
+                <p class="project__desc">
+                  Application web complète qui recense les anciens élèves du
+                  GRETA : annuaire dynamique, authentification et tableau de
+                  bord administrateur.
+                </p>
+                <ul class="tags tags--sm">
+                  <li>React</li>
+                  <li>Tailwind</li>
+                  <li>PHP</li>
+                  <li>MySQL</li>
+                </ul>
+                <div class="project__links">
+                  <a
+                    href="https://github.com/Malaury-prog/PROJET-ALUMNI"
+                    target="_blank"
+                    rel="noopener"
+                    >Code source →</a
+                  >
+                  <a href="#" class="is-disabled">Démo →</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project project--empty reveal">
+              Bientôt — un nouveau projet
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section section--contact">
+        <div class="container">
+          <div class="contact reveal">
+            <p class="overline">Échangeons</p>
+            <h2 class="section__title">Travaillons ensemble</h2>
+            <p class="contact__lead">
+              Une question, une opportunité, ou simplement l'envie d'échanger ?
+              Ma boîte de réception est ouverte.
+            </p>
+            <div class="contact__links">
+              <a
+                href="https://www.linkedin.com/in/malaury-c-952b77236/"
+                target="_blank"
+                rel="noopener"
+                class="btn btn--solid"
+                >LinkedIn</a
+              >
+              <a
+                href="https://github.com/Malaury-prog"
+                target="_blank"
+                rel="noopener"
+                class="btn btn--ghost"
+                >GitHub</a
+              >
+              <a href="mailto:Cousin.mal3@gmail.com" class="btn btn--ghost"
+                >Email</a
+              >
+            </div>
+            <a
+              href="assets/cv.pdf"
+              download="CV_Malaury_Cousin.pdf"
+              class="contact__cv"
+              >Télécharger mon CV</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <span class="site-footer__name">Malaury Cousin</span>
+        <span>©Conçu et développé avec soin</span>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
